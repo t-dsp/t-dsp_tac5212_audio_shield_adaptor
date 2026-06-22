@@ -1,0 +1,18 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "7b252de6-8b62-4453-85b5-1ed936357885")
+	(paper "A4")
+	(lib_symbols)
+	(text "Power Filter\n"
+		(exclude_from_sim no)
+		(at 115.57 43.434 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f52149c2-dd06-4528-9f48-56b7c53683bd")
+	)
+)

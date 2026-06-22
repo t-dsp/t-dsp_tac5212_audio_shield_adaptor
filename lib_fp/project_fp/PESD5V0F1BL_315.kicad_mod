@@ -9,7 +9,7 @@
 		(at 0.06 -1.48 180)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "d29e34f4-a76c-42a5-82f7-a9e7e40835ee")
+		(uuid "0d2674e3-4328-4f85-94a2-d4923546c13a")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -17,11 +17,11 @@
 			)
 		)
 	)
-	(property "Value" "~"
+	(property "Value" "ESD DIODE"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "f29e75b0-892e-4cb2-9177-a4fd347518d5")
+		(uuid "5858c0ea-803b-4fce-b89d-1a59685cbe3e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -33,7 +33,7 @@
 		(at 0 0 180)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5b3a265e-7d2a-4f29-a8c0-e349634d4cec")
+		(uuid "2b772540-552f-4eb4-86f6-e77e4ad83412")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,11 +41,11 @@
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "15VC Clamp 2.5A Ipp ESD DIODE DFN1006-2"
 		(at 0 0 180)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a75a0062-a668-43ee-939a-e0cb7acd06d1")
+		(uuid "5fa322fa-446e-49a7-96de-eac5889828e5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -58,7 +58,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d0e88dba-1c15-4f28-8a04-204df2279a07")
+		(uuid "d4980fd1-b059-4bd0-b2ea-86e2bca088d0")
 		(effects
 			(font
 				(size 1 1)
@@ -71,7 +71,59 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "705e169d-2c3d-4060-9360-603e4e2645d0")
+		(uuid "b3f2d971-bd91-4d32-991e-4fa6400d2757")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC TYPE" "SMD"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0d54b463-678e-4814-a3e2-11ed92e9a2e8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC_MPN" "PESD5V0F1BL,315"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87280d6d-bddc-411e-a1aa-ca45948373a3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC_Manufacturer" "Nexperia"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eb70ac09-c929-4e29-af6a-d69e1efe7fec")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package / Case" "DFN1006-2"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "de40e804-39b9-4583-85c8-5f71538ef277")
 		(effects
 			(font
 				(size 1 1)
@@ -88,7 +140,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "fbd76cc8-8927-4914-a617-a3c933165e71")
+		(uuid "63e337c6-4117-40aa-bac2-f51bf52eb954")
 	)
 	(fp_line
 		(start -0.8 0)
@@ -98,7 +150,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "0a92ddd3-a579-4921-856d-5bb9acde6708")
+		(uuid "630446d9-db0b-4ad9-9e58-0afe759672d3")
 	)
 	(fp_arc
 		(start -0.8 -0.1)
@@ -109,7 +161,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "ab6c764e-68ee-4d5f-8852-9e02cc3f7a92")
+		(uuid "f1180574-0c65-48c7-8636-9257ea2b1b67")
 	)
 	(fp_arc
 		(start -0.8 0)
@@ -120,7 +172,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "85ca598f-1313-4a8a-ac2a-9c127ab0335c")
+		(uuid "946b2a67-cdee-4374-8408-f0af68ef4b85")
 	)
 	(fp_line
 		(start -1.05 -0.85)
@@ -130,7 +182,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "d6e86eab-1f16-4b06-a1f5-ca736aaa9579")
+		(uuid "4371e693-5bd0-4108-84e1-b9f9f2bc3b4f")
 	)
 	(fp_line
 		(start -1.05 0.85)
@@ -140,7 +192,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "b446276b-bf4c-429d-aef9-6c9e58c7d108")
+		(uuid "07822cfc-5c86-469e-9af9-c44d29479dfa")
 	)
 	(fp_line
 		(start 1.05 -0.85)
@@ -150,7 +202,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "5ea1423a-456f-4c08-b4cb-d744111b47b3")
+		(uuid "2a76f2f7-4c70-4043-a71c-66d02938a56e")
 	)
 	(fp_line
 		(start 1.05 0.85)
@@ -160,7 +212,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "ba43b36d-0ec8-473d-b548-03685a2860e3")
+		(uuid "55ceb2e0-e627-4906-ab67-53a491cfc389")
 	)
 	(fp_line
 		(start -0.5 -0.3)
@@ -170,7 +222,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "e24cf063-7cd0-4ddc-b1b8-91dc778c765b")
+		(uuid "482ee90a-79f6-45b2-b55e-47e499adadc2")
 	)
 	(fp_line
 		(start -0.5 0.3)
@@ -180,7 +232,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "9545f286-1a00-4b4f-a7f2-c192351e1981")
+		(uuid "b0230e4a-814b-49ad-bda2-6e0261b654b9")
 	)
 	(fp_line
 		(start 0.5 -0.3)
@@ -190,7 +242,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "9c69e519-7cce-4e0f-8e03-9f728fff3d34")
+		(uuid "db45802c-cefc-4752-96e5-a818b2e1bc0f")
 	)
 	(fp_line
 		(start 0.5 0.3)
@@ -200,19 +252,19 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "e2c25a24-733d-4ce2-bc78-0ad6d7e72882")
+		(uuid "76fa65ba-3935-407b-bfd8-4f5bde24f3d6")
 	)
 	(pad "1" smd rect
 		(at -0.35 0)
 		(size 0.4 0.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "3bf8c8a7-c015-4c4f-b93a-03f246119ffc")
+		(uuid "923ad9a7-e747-4447-97ee-37e19c44abd9")
 	)
 	(pad "2" smd rect
 		(at 0.35 0)
 		(size 0.4 0.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "86da26a8-075e-4c11-9248-5f5fd9d18339")
+		(uuid "f9cdd707-dca9-426d-aa03-bbe4b0ea3aaa")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/3d_models/PESD5V0F1BL_315.stp"

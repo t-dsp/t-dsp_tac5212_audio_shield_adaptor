@@ -1,0 +1,206 @@
+(footprint "Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Miniature Crystal Clock Oscillator Abracon ASDMB series, 2.5x2.0mm package, http://www.abracon.com/Oscillators/ASDMB.pdf")
+	(tags "SMD SMT crystal oscillator")
+	(property "Reference" "REF**"
+		(at 0 -2.45 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b57176ae-0754-4450-96ec-3371fe13dc79")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "audio clock"
+		(at 0 2.45 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "473b0c9f-12d8-4d01-932d-ad65cf73d435")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4f24bd08-cbfb-4345-96f6-de4224bf5511")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2b6bb2e1-94ab-4bcc-a586-79a71cbc8963")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.35 0)
+		(end -1.35 1.14)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7e3c497d-dab0-4830-9592-8951b1e5697b")
+	)
+	(fp_line
+		(start 1.5 1.45)
+		(end 1.5 -1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fd0caf9d-09ef-4732-b0c0-24b00b924d21")
+	)
+	(fp_line
+		(start 1.5 -1.45)
+		(end -1.5 -1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ae3d5209-6f4d-43fb-90bb-a293a7183a5c")
+	)
+	(fp_line
+		(start -1.5 1.45)
+		(end 1.5 1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4f981df4-ac78-4d29-95f2-92d3417ad571")
+	)
+	(fp_line
+		(start -1.5 -1.45)
+		(end -1.5 1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5f4bc08b-1327-4819-b38c-a247e1b4e840")
+	)
+	(fp_line
+		(start 1.25 1)
+		(end -0.75 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "977eb5f0-28d8-45dc-a3a6-b4a407a2570f")
+	)
+	(fp_line
+		(start 1.25 -1)
+		(end 1.25 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "166d6b2f-6eca-4c59-938c-f8a67db1f8a7")
+	)
+	(fp_line
+		(start -1.25 0.5)
+		(end -0.75 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "95ea526a-c192-4d10-baac-41aa960f8e41")
+	)
+	(fp_line
+		(start -1.25 0.5)
+		(end -1.25 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cce033cf-6659-4a5b-b808-cc3b7b9be788")
+	)
+	(fp_line
+		(start -1.25 -1)
+		(end 1.25 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "27428a6e-6493-4b82-82d0-b8c869c50153")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "6575053e-d8ec-4436-b7fa-1f70a1119145")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.105)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.825 0.775 180)
+		(size 0.65 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e1c5d557-50c9-4cae-b9e7-ca171466fb06")
+	)
+	(pad "2" smd rect
+		(at 0.825 0.775 180)
+		(size 0.65 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a102d6be-d4de-4b26-9e9e-e76569600d3d")
+	)
+	(pad "3" smd rect
+		(at 0.825 -0.775 180)
+		(size 0.65 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7bb7e7c1-b27d-4513-bbba-5c75223beacd")
+	)
+	(pad "4" smd rect
+		(at -0.825 -0.775 180)
+		(size 0.65 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ff82da98-45bf-4c12-a482-83b4261afea2")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Oscillator.3dshapes/Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -9,7 +9,7 @@
 		(at 0.575 -0.925 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "776ada35-aa65-43dd-a33a-bcfa90039d1e")
+		(uuid "4550b8a4-5830-4c79-8132-58e4e0fb3d9b")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -17,11 +17,11 @@
 			)
 		)
 	)
-	(property "Value" "0 ohm"
+	(property "Value" "jumper"
 		(at 0.5 -2.5 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "51fec940-5551-4a49-8bf7-c74e06d132b9")
+		(uuid "caf78f46-2702-4ed3-bf3a-9872a7bb9c09")
 		(effects
 			(font
 				(size 1 1)
@@ -29,11 +29,11 @@
 			)
 		)
 	)
-	(property "Datasheet" ""
+	(property "Datasheet" "~"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "975eb840-7a98-4b01-8f98-c9cdfc090eed")
+		(uuid "455e044d-3ce7-4eee-b306-ef53bcec638f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,11 +41,11 @@
 			)
 		)
 	)
-	(property "Description" "RES 0Ω ±1% 125mW 0805"
+	(property "Description" "Net tie, 2 pins"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e68ae308-317d-4028-89f2-512a22d5aa40")
+		(uuid "16dfbdcd-54a2-4c15-bc67-82c4dd1f8f5c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,12 +53,12 @@
 			)
 		)
 	)
-	(property "Package / Case" "R0805"
-		(at 0 0 0)
+	(property "Package / Case" "DNP"
+		(at 0 0 180)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "abf67399-93b8-4bd6-adf0-940f3cb99647")
+		(uuid "a87f890e-56fc-47d5-a9ca-7b1a18345ffb")
 		(effects
 			(font
 				(size 1 1)
@@ -66,12 +66,12 @@
 			)
 		)
 	)
-	(property "LCSC" "C17477"
-		(at 0 0 0)
+	(property "LCSC" ""
+		(at 0 0 180)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0bcf1d06-dcdb-4df2-bdc3-d3c53e156868")
+		(uuid "daa03c16-7ea7-4328-8a47-4762fe73635c")
 		(effects
 			(font
 				(size 1 1)
@@ -80,11 +80,11 @@
 		)
 	)
 	(property "LCSC TYPE" "SMD"
-		(at 0 0 0)
+		(at 0 0 180)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "82680085-718d-44d1-9229-ebea08d5b899")
+		(uuid "ee9392ea-20cc-4435-b91e-cb194bf7ce56")
 		(effects
 			(font
 				(size 1 1)
@@ -93,11 +93,11 @@
 		)
 	)
 	(property "LCSC_MPN" "0805W8F0000T5E"
-		(at 0 0 0)
+		(at 0 0 180)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e4e746ee-56b0-40dc-b583-74f547e07825")
+		(uuid "b31e3c41-fe1f-4f53-b4c6-f86e3e9e2e7c")
 		(effects
 			(font
 				(size 1 1)
@@ -106,11 +106,37 @@
 		)
 	)
 	(property "LCSC_Manufacturer" "UNI-ROYAL"
-		(at 0 0 0)
+		(at 0 0 180)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "13f1ca1e-d2ca-4a1b-884b-52f3dfb77f6e")
+		(uuid "34485e48-5c9a-4ba9-b457-f573973e18d3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Label" "G"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6eda8f9d-13bc-4e9f-8f19-112d3660a257")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "TAC5212EVM" "n/a"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "afd8208d-9fef-41d4-a19f-3258398d573f")
 		(effects
 			(font
 				(size 1 1)
@@ -130,7 +156,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(uuid "2cbbc9da-c4d2-469f-8666-53343325dd4e")
+		(uuid "c56fd4ed-762a-4f9f-8127-8e8b5858c506")
 	)
 	(fp_poly
 		(pts
@@ -142,19 +168,19 @@
 		)
 		(fill yes)
 		(layer "F.Mask")
-		(uuid "76fd8424-cd05-4140-9d6b-bb536a8fa54e")
+		(uuid "44e0f0cc-f335-4e01-8962-c1c03b6a3ea2")
 	)
 	(pad "1" smd rect
-		(at -0.5 0 180)
+		(at -0.5 0)
 		(size 0.508 0.508)
 		(layers "F.Cu" "F.Mask")
-		(uuid "928f1b2a-ff65-4fee-a8c3-2665b4892bfd")
+		(uuid "68bd6065-0d2f-4a2e-b6df-a933e2484b10")
 	)
 	(pad "2" smd rect
-		(at 0.5 0 180)
+		(at 0.5 0)
 		(size 0.508 0.508)
 		(layers "F.Cu" "F.Mask")
-		(uuid "6d69f7b9-0fbe-47d0-8ac5-f3803b633f01")
+		(uuid "242c09e5-aa19-4f63-a6cf-23cd096e75a0")
 	)
 	(embedded_fonts no)
 )

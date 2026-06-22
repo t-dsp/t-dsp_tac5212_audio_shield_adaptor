@@ -9,7 +9,7 @@
 		(at 0.22 -1.26 180)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "181e67ca-69e8-4b00-8b9f-6424e2e5d33a")
+		(uuid "be37da93-022f-41a8-a12c-cfa2b82c2a9a")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -21,7 +21,7 @@
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "48dafebf-ae8b-432b-977a-0e97dfa7a88d")
+		(uuid "c9c92da1-0655-4b5b-8953-704a6585a390")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -33,7 +33,7 @@
 		(at 0 0 180)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "dda6cfd8-32c6-4d1b-a044-f7b04ad1cf7a")
+		(uuid "3cf31644-5e06-4a8b-bfdc-e5c2d89a1f95")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45,7 +45,7 @@
 		(at 0 0 180)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a67f98a7-67e1-47d0-923f-4e8fd6d60ee9")
+		(uuid "e0f9fd19-96fd-4133-8119-bc20d55f9d55")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -58,7 +58,59 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "159f8979-7fd2-48a3-9e9f-4eb042cbec92")
+		(uuid "eaf01d7c-d8ed-41eb-8f61-88f5eaf48a65")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC TYPE" "SMD"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "14c88840-51e6-4295-bdbc-8bbdee55bd8e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC_MPN" "BLM15AG601SN1D"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "61034f18-0551-4126-9520-18b9eb2f4404")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC_Manufacturer" "muRata"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e809da93-e3d7-4c82-b9e7-432094b2a5f6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package / Case" "0402"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fb01922a-e3e2-49f0-8f2e-5da8289e413d")
 		(effects
 			(font
 				(size 1 1)
@@ -75,7 +127,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d7af1502-daf7-45d2-9969-2625d85ce517")
+		(uuid "f005ae4a-e007-4ca5-a13a-a77a3288d17c")
 	)
 	(fp_line
 		(start -1.175 -0.7)
@@ -85,7 +137,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "4afb1ed6-7487-4695-b507-43ecd86ea365")
+		(uuid "ff9cf6a1-c8fd-47f1-ba5e-4c75766b7e49")
 	)
 	(fp_line
 		(start -1.175 0.7)
@@ -95,7 +147,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "aaa3830a-5f4a-4bfc-b79d-68cf7aa5ae11")
+		(uuid "3971fb21-2864-43c8-bcd6-9359319cfe1b")
 	)
 	(fp_line
 		(start 1.175 -0.7)
@@ -105,7 +157,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "90ae0958-cb48-4af2-ad9d-694c64b5e7e3")
+		(uuid "9909392b-793d-4b6f-ac8e-af787fc7d476")
 	)
 	(fp_line
 		(start 1.175 0.7)
@@ -115,7 +167,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "d346359b-171d-4821-afff-0a269fd214aa")
+		(uuid "8939f6f9-52db-4725-b9e4-b408613dc31d")
 	)
 	(fp_line
 		(start -0.5 -0.25)
@@ -125,7 +177,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "05fd56ec-c9ae-4730-ac8b-08097401b97c")
+		(uuid "3dc4ec38-6b25-440f-b2f2-8fee63fbc8c8")
 	)
 	(fp_line
 		(start -0.5 0.25)
@@ -135,7 +187,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "595e6a8d-f0db-42a2-8daa-b24e0d217bf1")
+		(uuid "528ad604-e605-42db-819b-ce08bec78a72")
 	)
 	(fp_line
 		(start 0.5 -0.25)
@@ -145,7 +197,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "8c7813d2-e415-49a9-87f5-ef269a77f072")
+		(uuid "e5f4f65c-842a-4924-b96b-c8102bb7edfb")
 	)
 	(fp_line
 		(start 0.5 0.25)
@@ -155,19 +207,19 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "03dbabf2-8220-4ec9-a62a-6cf527744767")
+		(uuid "8fb6f994-efba-4504-8445-19612a07cfed")
 	)
 	(pad "1" smd rect
 		(at -0.4 0)
 		(size 0.4 0.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "3e591f8c-54f3-4be2-9cda-2655e6100b94")
+		(uuid "2fe13b62-22c7-4625-a8b0-c94b2fce4c9d")
 	)
 	(pad "2" smd rect
 		(at 0.4 0)
 		(size 0.4 0.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "81e47570-067d-4f1a-8fe9-4a1383a4f3fc")
+		(uuid "fe8c81fd-33f3-4471-9b98-8cfcb68763d8")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/3d_models/BLM15AG601SN1D.stp"
